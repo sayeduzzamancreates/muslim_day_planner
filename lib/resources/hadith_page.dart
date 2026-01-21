@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class HadithPage extends StatelessWidget {
   const HadithPage({super.key});
 
-  // 20 Hadiths with references
+  //Hadiths with references
   static const List<Map<String, String>> hadiths = [
     {
       "title": "1. Intentions",
